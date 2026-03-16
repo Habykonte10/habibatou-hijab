@@ -1,0 +1,155 @@
+/* --- Style général --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #fdf8f5; /* Beige clair */
+    color: #333;
+}
+
+/* --- En-tête --- */
+header {
+    background: linear-gradient(90deg, #d4a373, #b07b4f);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    margin: 5px 0;
+}
+
+/* --- Menu navigation --- */
+nav {
+    background-color: #a97d65; /* Marron doux */
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fdd5b1; /* Beige clair au survol */
+}
+
+/* --- Bannière --- */
+.banniere {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(90deg, #f7d7c4, #d4a373); /* Dégradé élégant */
+}
+
+.banniere h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #5a3e2b; /* Marron foncé */
+    margin-bottom: 10px;
+}
+
+.banniere p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    color: #6e4b34; /* Marron clair */
+}
+
+/* --- Produits --- */
+.produits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.carte {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.carte:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.carte img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.prix {
+    font-size: 18px;
+    font-weight: bold;
+    color: #b07b4f;
+}
+
+/* --- Boutons --- */
+button {
+    background: #d4a373;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #b07b4f;
+}
+
+/* --- Formulaire de contact --- */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+form input, form textarea {
+    margin: 5px 0;
+    padding: 8px;
+}
+
+form button {
+    background-color: #a97d65;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #8b5a3c;
+}
+
+/* --- Pied de page --- */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #d4a373;
+    color: white;
+    margin-top: 20px;
+}
